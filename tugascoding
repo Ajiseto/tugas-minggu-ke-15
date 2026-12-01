@@ -1,3 +1,5 @@
+
+```java
 import java.util.Scanner;
 
 public class EvaluasiKecepatanInternet {
@@ -57,7 +59,7 @@ public class EvaluasiKecepatanInternet {
         input.close();
     }
 }
-
+```
 
 ALGORITMA EvaluasiInternet
 
@@ -94,6 +96,7 @@ END ALGORITMA
 
 
 
+```java
 import java.util.Scanner;
 
 public class RekapJamKerjaPegawai {
@@ -201,7 +204,7 @@ public class RekapJamKerjaPegawai {
         input.close();
     }
 }
-
+```
 
 ALGORITMA RekapJamKerja
 
@@ -242,6 +245,7 @@ END ALGORITMA
 
 
 
+```java
 import java.util.Scanner;
 
 public class RekapNilaiMahasiswa {
@@ -370,7 +374,7 @@ public class RekapNilaiMahasiswa {
         input.close();
     }
 }
-
+```
 
 
 ALGORITMA RekapNilaiMahasiswa
